@@ -6,7 +6,7 @@ The registry is deliberately separate from the sites that consume it. It stores 
 
 ## Current state
 
-- Registry version: `0.1.0`
+- Registry version: `0.1.1`
 - Registry status: `canonical-approved` — the seven initial shared identity records have been reconciled against the currently published project graphs. Adoption by each consuming build remains staged and version-pinned.
 - Data file: [`entities.json`](./entities.json)
 - JSON Schema: [`schemas/entity-registry.schema.json`](./schemas/entity-registry.schema.json)
@@ -47,7 +47,7 @@ The mutable discovery URL is:
 https://raw.githubusercontent.com/dan-beranek/dio-odi-entity-registry/main/entities.json
 ```
 
-Use the `main` URL for discovery and development only. Production builds must pin an immutable Git commit SHA and record it in their build metadata. A release tag such as `v0.1.0` is a convenient human-readable alias, but the commit SHA remains the reproducibility anchor. Do not silently consume the moving `main` branch in production builds.
+Use the `main` URL for discovery and development only. Production builds must pin an immutable Git commit SHA and record it in their build metadata. A release tag such as `v0.1.1` is a convenient human-readable alias, but the commit SHA remains the reproducibility anchor. Do not silently consume the moving `main` branch in production builds.
 
 For a consumer, the preferred pattern is to vendor an exact snapshot from the pinned commit, verify that snapshot against the same immutable upstream commit in CI, and project only the required entity fields into the consumer's own graph. A snapshot is a build input, not a second authority.
 
