@@ -58,7 +58,7 @@ EXPECTED_ENTITIES = {
         "@id": "https://dan-beranek.github.io/dio-odi-autorsky-koncept/#framework",
         "@type": ["https://schema.org/CreativeWork"],
         "name": "DIO/ODI author-led framework",
-        "url": "https://dan-beranek.github.io/dio-odi-autorsky-koncept/",
+        "url": "https://concept.danielberanek.cz/",
     },
 }
 
