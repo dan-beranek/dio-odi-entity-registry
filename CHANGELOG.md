@@ -2,6 +2,13 @@
 
 All notable registry changes are documented here.
 
+## 0.2.0 — 2026-12-31
+
+- Added the canonical DIO Intro WebApplication identity at `https://apps.danielberanek.cz/dio-intro/#software`.
+- Registered the source and hosted application pages as provenance records.
+- Preserved authority boundaries: DIO/ODI concept definitions remain governed by the Reference Model; this registry records the application identity only.
+- Coordinated the immutable 0.2.0 snapshot rollout across registered consumers.
+
 ## 0.1.1 — 2026-11-28
 
 - Updated the canonical URL of the author-led DIO/ODI concept to `https://concept.danielberanek.cz/` after the custom-domain migration.

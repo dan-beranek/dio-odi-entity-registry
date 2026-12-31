@@ -6,8 +6,8 @@ The registry is deliberately separate from the sites that consume it. It stores 
 
 ## Current state
 
-- Registry version: `0.1.1`
-- Registry status: `canonical-approved` — the seven initial shared identity records have been reconciled against the currently published project graphs. Adoption by each consuming build remains staged and version-pinned.
+- Registry version: `0.2.0`
+- Registry status: `canonical-approved` — the eight shared identity records have been reconciled against the registered source and consumer graphs, including the direct DIO Intro application route. Adoption by each consuming build remains staged and version-pinned.
 - Data file: [`entities.json`](./entities.json)
 - JSON Schema: [`schemas/entity-registry.schema.json`](./schemas/entity-registry.schema.json)
 - Validation: [`scripts/validate_registry.py`](./scripts/validate_registry.py)
