@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "source_release": {
-    "registry_version": "0.1.1",
-    "registry_commit": "e9a1262f848628ffb365c1d2b961ba21647ded3a",
+    "registry_version": "0.2.0",
+    "registry_commit": "42729cbee0427d704ed32d7f1867c4b8c803997d",
     "registry_path": "entities.json"
   },
   "policy": "Every active consumer must pin the approved source release by immutable commit SHA and carry a byte-identical local snapshot. Consumer upgrades are deliberate, reviewed changes; production builds must not follow the moving main branch.",
@@ -34,6 +34,12 @@
     {
       "id": "reference-model",
       "repository": "dan-beranek/dio-odi-reference-model",
+      "branch": "main",
+      "lock_path": "metadata/entity-registry.lock.json"
+    },
+    {
+      "id": "dio-intro",
+      "repository": "dan-beranek-apps/dio-intro",
       "branch": "main",
       "lock_path": "metadata/entity-registry.lock.json"
     }
